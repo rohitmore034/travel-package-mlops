@@ -1,0 +1,22 @@
+artifact_path: file:///content/drive/MyDrive/Colab Notebooks/mlops_project/mlruns/260000004499610732/models/m-cfaf4c8468b2497f99208fd70fb1ba6b/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.12
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+mlflow_version: 3.7.0
+model_id: m-cfaf4c8468b2497f99208fd70fb1ba6b
+model_size_bytes: 577778
+model_uuid: m-cfaf4c8468b2497f99208fd70fb1ba6b
+prompts: null
+run_id: dce60ead985243cab385d6147dc789e0
+utc_time_created: '2025-12-07 12:09:33.983130'

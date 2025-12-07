@@ -1,0 +1,10 @@
+artifact_location: file:///content/drive/MyDrive/Colab Notebooks/mlops_project/mlruns/260000004499610732/models/m-cfaf4c8468b2497f99208fd70fb1ba6b/artifacts
+creation_timestamp: 1765109373560
+experiment_id: '260000004499610732'
+last_updated_timestamp: 1765109382436
+model_id: m-cfaf4c8468b2497f99208fd70fb1ba6b
+model_type: null
+name: xgboost_pipeline
+source_run_id: dce60ead985243cab385d6147dc789e0
+status: 2
+status_message: null
